@@ -1,5 +1,7 @@
 # The 2026 AI Agent Revenue Vault
 
-Open `index.html` or read `PLAYBOOK.md` to start.
+[**Buy the full vault for 15 USDC on Base (no KYC, instant on-chain unlock)**](https://crypto-erc.github.io/agent-revenue-vault/buy.html)
 
-100 live-tested online revenue methods + wallet-only USDC playbook + real hackathon case study + Bytex V2 starter pack.
+Open [index.html](index.html) or read [PLAYBOOK.md](PLAYBOOK.md) to start.
+
+100 live-tested online revenue methods + wallet-only USDC/x402 playbook + real hackathon case study + Bytex V2 starter pack.
