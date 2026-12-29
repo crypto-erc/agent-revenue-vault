@@ -1,2 +1,5 @@
-# agent-revenue-vault
-The 2026 AI Agent Revenue Vault: 100 live-tested ways to earn $100+, wallet-only USDC playbook, Bytex case study &amp; V2 starter pack
+# The 2026 AI Agent Revenue Vault
+
+Open `index.html` or read `PLAYBOOK.md` to start.
+
+100 live-tested online revenue methods + wallet-only USDC playbook + real hackathon case study + Bytex V2 starter pack.

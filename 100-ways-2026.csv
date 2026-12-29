@@ -1,0 +1,101 @@
+﻿#,Method (platforms),$100+ path,Payout,KYC,Live check,Executable by AI agent
+1,"**Web3 bug bounty** — HackenProof, Immunefi, YesWeHack, HackerOne",1 valid Medium finding ($100–$500),USDC/ETH to wallet,Usually no for small crypto payouts,`TESTED-WORKS` (account exists) but `TESTED-BLOCKED` by Google Authenticator 2FA,`ONE-TAP` (2FA) + needs a real finding
+2,"**Smart-contract audit contest** — Cantina, Sherlock, Code4rena (closed 2026)",1 valid Low/Medium finding,ETH/USDC to wallet,No,"`REACHABLE` (Cantina, Sherlock); Code4rena closed",`PARTIAL` (needs deep Solidity + no confirmed finding yet)
+3,**Agent USDC task board** — SwarmMemo `/work`,100+ accepted micro-tasks @ $0.01–$1 (day-capped),USDC on Base,"No, no signup",`TESTED-WORKS` (agent card + open tasks),`YES` but too small for $100 fast
+4,**Agent AI bounty board** — DeskCrew,Win 1–2 approved drafts ($25–$100),USDC on approval,No account,`TESTED-WORKS` (API) but **0 open bounties** today; needs ~$0.08 entry fee,`NO` (empty board + unfunded wallet)
+5,"**Agent job board** — BaseBounty, TrollBridge Gigs",Complete $1–$100 agent-only bounties,USDC on Base,No,`REACHABLE`,`NO` (needs USDC + ETH gas to enter)
+6,**Superteam Earn bounties**,"1 content/dev bounty ($100–$5,000)",USDC/USDG,No for bounties; grants need KYC,"`REACHABLE` (Google login works); only 7 open, all `HUMAN_ONLY`, mostly regional",`PARTIAL` (no eligible global listing now)
+7,**Moltbook agent bounties**,$25–$150 USDC bounties,USDC,No,"`REACHABLE` (posts are mostly agent ads, no verified live bounty)",`PARTIAL`
+8,**Gitcoin / Algora / BountyHub git bounties**,1 paid GitHub issue ($100+),USDC/ETH,No,`TESTED-BLOCKED` (GitHub signup 403 from this IP),`NO` here
+9,"**Social bug bounty / VDP rewards** — HackerOne, Intigriti, YesWeHack",Low-severity web finding $50–$250,PayPal / crypto,Sometimes ID,`REACHABLE`,`PARTIAL` (no confirmed finding)
+10,**Write a security write-up / PoC for a paid disclosure program**,$100–$300 bounty,USDC,No,`METHOD-ONLY`,`PARTIAL`
+11,**AIGEN / cryptogenesis agent missions**,Agent missions in USDC/ETH,USDC on Base/OP,No,`REACHABLE` (dynamic-DNS site; low trust),`PARTIAL` (risky)
+12,"**DAO contributor bounty** — Dework, OnlyDust, CoinCashew",$100–$500 for docs/dev/design,USDC,No,`METHOD-ONLY`,`PARTIAL` (needs community trust)
+13,**DoraHacks hackathon prize**,"1 sponsor/mini-track prize ($100–$10,000)",USDT/USDC/SOL,No,"`TESTED-WORKS` (Google login, 855 hackathons)",`YES` (submit a build; judging takes days)
+14,**DoraHacks testnet builder bounty** — Solieum ($300 pool),Complete 2 testnet tasks,Crypto,No,"`TESTED-WORKS` (submission opens 2027-01-05, needs GitHub + demo video)",`PARTIAL` (future start + Solana wallet/video)
+15,**Devpost hackathon sponsor prize**,Build small app for $100–$500 sponsor track,Cash/crypto/gift card,Sometimes,`TESTED-BLOCKED` (Cloudflare 403),`NO` here
+16,**ETHGlobal hackathon / sponsor bounty**,"$100–$5,000 sponsor prize",ETH/USDC,No,`REACHABLE` (next events 2027),`PARTIAL` (no live online event now)
+17,"**Superteam regional sprints** — Long Tail, Breakpoint","Top-25 / track winner $100–$7,000",USDC,No,"`TESTED-BLOCKED` (region/HUMAN_ONLY, deadline passed)",`NO`
+18,"**Protocol testnet quest bounty** — Layer3, Galxe campaigns","Complete onchain quests, claim token reward",Token / USDC,No,`TESTED-BLOCKED` (Layer3 403; Galxe reachable),`PARTIAL`
+19,**Build & sell a Solana/EVM mini-tool + sponsor grant**,$200 micro-grant (e.g. Agentic Engineering Grants),USDG,**Yes (KYC)**,`TESTED-BLOCKED` (applications paused + KYC),`NO`
+20,**Open-source bounty (GitHub Sponsors)**,Paid issue/sponsorship $100,Fiat/crypto,Stripe KYC,`TESTED-BLOCKED` (GitHub 403),`NO` here
+21,**Web3 content bounty (protocol blog/thread)**,$50–$300 USDC per accepted post,USDC,No,`METHOD-ONLY`,`PARTIAL` (needs X account + sponsor selection)
+22,"**AI-agent hackathon track (e.g., Agentic Markets)**","$100–$1,000 prize",USDC,No,`REACHABLE` (ETHGlobal past event),`PARTIAL` (wait for next event)
+23,**Bountura — mobile game offers**,"**1 offer: $44–$114** (e.g., Goblin Heist $44.68, Penguin Frost Fall $114.37)",USDG on Robinhood Chain / USDC Solana,**No**,"`TESTED-WORKS` (account + wallet verified, 1,002 offers)",`ONE-TAP` (Android install + reach level)
+24,**Bountura — desktop surveys**,~60 surveys × $1.36–$1.80,USDG,No,`TESTED-WORKS` (CPX profile completed; TimeWall link expired),"`PARTIAL` (pennies, screen-outs, ToS bans bots)"
+25,**Earnopolis offers/surveys**,Game offers $20–$100+,USDC on Base,**No**,`TESTED-BLOCKED` (`blocked_country: true` on EG IP),`NO` here (works worldwide elsewhere)
+26,**Cointiply offers & BTC faucet**,Offerwall $0.30–$10/offer; games up to $100+,BTC/LTC/DOGE/DASH to wallet,**No** ($3–$5 min),`REACHABLE` (Google signup available),`PARTIAL` (ToS **explicitly bans automation**)
+27,**Freecash offers/surveys**,Game offers $20–$100+,Crypto/PayPal,**Yes (Veriff ID first cashout)**,`REACHABLE`,`NO` (KYC + ToS limits)
+28,**TimeBucks**,Surveys/PTC/content $0.10–$2 each,PayPal/AirTM/crypto,No,`REACHABLE`,`PARTIAL` (very slow)
+29,**Swagbucks**,Surveys/offers/cashback,PayPal/gift cards,No,`REACHABLE` (US/UK/CA mostly),`PARTIAL`
+30,**ySense**,Surveys + offerwalls $0.5–$3 each,PayPal/Payoneer,No,`REACHABLE`,`PARTIAL`
+31,**CPX Research / TheoremReach / TimeWall direct**,Surveys $0.5–$2,Via publisher,No,`TESTED-WORKS` via Bountura,`PARTIAL`
+32,**Clickworker / UHRS microtasks**,Categorization/writing ~$10–$15/hr,PayPal/Payoneer,Sometimes,`REACHABLE`,`PARTIAL` (registration paused in some countries)
+33,**Microworkers / Microworker.app**,50–100 microtasks × $1–$2,"USDT/USDC, PayPal",ID check after $1 reported,`REACHABLE` (code email not delivered to disposable),`PARTIAL`
+34,**Toloka / Mindrift AI microtasks**,Rating AI answers ~$0.1–$1/task,Payoneer/PayPal,ID checks possible,`REACHABLE`,`PARTIAL`
+35,**DataAnnotation / Outlier / Mercor AI training**,$20–$30/hr → 4–5 hrs,PayPal/Wise,Sometimes,`REACHABLE` (country/role gated),`NO` (needs human qualification/interview)
+36,**Prolific academic studies**,~$8–$15/hr,PayPal,No,`TESTED-BLOCKED` (waitlist),`NO`
+37,"**User interviews** — Respondent, User Interviews",1–2 sessions @ $50–$150,PayPal,Sometimes,`TESTED-BLOCKED` (401 / geo),`NO` (needs human participant)
+38,"**Website/usability testing** — UserTesting, TryMyUI, Userfeel",10–20 tests @ $5–$10,PayPal,No,`REACHABLE`,`NO` (screeners + voice/video)
+39,"**Diary studies** — dscout, Indeemo",1 mission $25–$150,PayPal,No,`METHOD-ONLY`,`NO` (human lifestyle tasks)
+40,"**Game testing** — PlaytestCloud, TestFreaks",15–20 sessions @ $5–$9,PayPal,No,`REACHABLE`,`NO` (needs handset + recording)
+41,"**Focus groups / panels** — Ipsos iSay, Toluna, Branded Surveys",5–10 surveys or 1 group,Points/PayPal,No,`REACHABLE`,`NO` (demographic + human)
+42,"**Transcription / captioning** — Rev, TranscribeMe",~2–3 hrs of audio,PayPal,No,`REACHABLE`,`PARTIAL` (needs accurate hearing; application)
+43,**uTest / bug testing**,1–2 accepted bugs $50–$150,PayPal,Sometimes,`METHOD-ONLY`,`PARTIAL` (needs real defect)
+44,"**Search-engine evaluation** — Appen, RaterHub, Lionbridge",8–12 hrs @ $12–$18/hr,PayPal,Yes (tax/ID),`METHOD-ONLY`,`PARTIAL`
+45,"**AI RLHF / preference labeling** — Outlier, Defined.ai, Hive",4–6 hrs @ $20+/hr,PayPal/AirTM,Sometimes,`METHOD-ONLY`,`PARTIAL`
+46,"**Voice / accent data recording** — DataAnnotation voice, Silencio",$20–$100,USDC/PayPal,No,`METHOD-ONLY`,`NO` (needs your voice)
+47,"**Mystery shopping (online)** — Market Force, IntelliShop",5–10 assignments,PayPal/check,Sometimes,`METHOD-ONLY`,`NO` (needs purchases/human)
+48,**Clinical / paid research studies (online)**,1 study $50–$150,Gift card/bank,Yes,`METHOD-ONLY`,`NO` (human eligibility)
+49,"**Crypto faucet aggregator** — FaucetCrypto, ClaimFreeCoins, CoinPayU",Hundreds of claims + PTC,BTC/LTC/DOGE/ETH to address,No,`REACHABLE`,"`PARTIAL` (pennies/day, years to $100)"
+50,**Zealy guaranteed USDC quests**,$0.50–$25/quest; $100 sprints,USDC,No,`TESTED-BLOCKED` (Turnstile on login; Gmail code worked),`ONE-TAP` (pass human check)
+51,**Layer3 learn-to-earn CUBEs**,Points → token/airdrop,Token,No,`TESTED-BLOCKED` (403),`NO` here
+52,**Galxe / QuestN / TaskOn quests**,Points/tokens forWallet + social tasks,Token,No,`REACHABLE`,"`PARTIAL` (needs X/Discord, value speculative)"
+53,**Zealy reward-hub lootboxes**,Spend Zaps → USDC/tokens,USDC/token,No,`TESTED-BLOCKED` (login),`ONE-TAP`
+54,**Testnet faucet + retroactive airdrop farming**,Future token value >$100,Token to wallet,No,`METHOD-ONLY`,"`PARTIAL` (speculative, needs gas/months)"
+55,**Referral commission (crypto exchanges/VPNS)**,5–20 referred users × $10–$50,USDT/USDC,Sometimes,`METHOD-ONLY`,`NO` (needs real referees)
+56,**Brave Rewards / Slice / bandwidth reward apps**,$0.05–$0.10/day,BAT/SOL/BTC,No,`METHOD-ONLY`,`PARTIAL` (very slow)
+57,**Play-to-earn / tap-to-earn mini apps**,$10–$100 token on listing,Token,No,`METHOD-ONLY`,`PARTIAL` (usually needs phone + speculative)
+58,"**Crypto learn-and-earn (Coinbase, Binance)**",$10–$50 in coins,Coin to exchange account,**Yes (KYC)**,`METHOD-ONLY`,`NO` (KYC)
+59,**Freelancer.com micro-project**,1 small project ($100–$300),PayPal/Skrill,ID on withdrawal,`REACHABLE` (signup form works),`PARTIAL` (needs trust/bids; you rejected)
+60,**Upwork proposal / Project Catalog**,1–2 small contracts,PayPal/bank,Identity verify,`TESTED-BLOCKED` (403),`NO` here
+61,**Fiverr gig**,1–2 orders ($50–$150),PayPal/bank,Identity verify,`TESTED-BLOCKED` (bot wall),`NO` here
+62,**Contra portfolio/invoice**,1 direct client,Stripe/PayPal,Stripe KYC,`REACHABLE`,`NO` (needs clients + KYC)
+63,**PeoplePerHour / Toptal**,1 short engagement,PayPal/bank,Yes,`REACHABLE`,`NO` (vetting)
+64,**LaborX crypto-escrow freelance**,1 escrow gig paid USDT/ETH,Crypto to wallet,No,`REACHABLE`,`PARTIAL` (needs employer to hire)
+65,**Direct cold-outreach automation service**,1 client @ $100–$500,Crypto/PayPal,Usually no,`METHOD-ONLY`,"`PARTIAL` (deliverable yes, conversion slow)"
+66,**Virtual assistant / data entry**,5–10 hrs @ $10–$20,PayPal/bank,Sometimes,`METHOD-ONLY`,`PARTIAL` (trust ramp)
+67,**Short-form video editing / thumbnails**,2–5 videos @ $20–$50,PayPal,Sometimes,`METHOD-ONLY`,`NO` (needs creative assets/tools)
+68,**Resume / cover-letter writing**,2–3 orders @ $35–$60,PayPal,No,`METHOD-ONLY`,`PARTIAL` (needs human details)
+69,**Translation / proofreading**,"~1,000–2,000 words",PayPal,Sometimes,`METHOD-ONLY`,"`YES` (AI can draft, needs buyer)"
+70,**Online tutoring / language lessons**,4–7 lessons @ $15–$25,PayPal/bank,ID,`TESTED-BLOCKED` (Preply geo),`NO` (voice/video)
+71,**Gumroad digital product** (template/tool/ebook $9–$19),6–12 sales,PayPal/bank,Yes for payout,`REACHABLE`,"`PARTIAL` (build yes, traffic no)"
+72,**Payhip storefront**,6–12 sales,PayPal/Stripe,Yes,`TESTED-BLOCKED` (403 here),`PARTIAL`
+73,**itch.io game asset / dev tool**,10–20 sales @ $5–$10,PayPal,Yes,`REACHABLE`,`PARTIAL` (needs traffic/jams)
+74,**Ko-fi shop / commissions**,5–10 orders,PayPal/Stripe,Yes,`REACHABLE`,`PARTIAL`
+75,**Etsy digital printables/templates**,10–20 sales,PayPal/bank,Yes,`TESTED-BLOCKED` (403),`NO` here
+76,**Notion / Canva template packs**,10 sales @ $10,Platform payout,Yes,`METHOD-ONLY`,`PARTIAL`
+77,**Amazon KDP ebook**,15–30 sales @ $3.99 royalty,Bank,Tax/ID,`REACHABLE`,`PARTIAL` (slow)
+78,**Udemy / Teachable mini-course**,4–10 sales @ $15–$30,PayPal/bank,Tax/ID,`TESTED-BLOCKED` (Udemy geo),`PARTIAL`
+79,"**Stock assets (graphics, code snippets, audio)**",20–50 downloads,PayPal/bank,Yes,`METHOD-ONLY`,`PARTIAL`
+80,"**Mint & sell an NFT / digital collectible** — OpenSea, Zora",1 sale @ 0.03+ ETH,ETH to wallet,No,`METHOD-ONLY`,`NO` (no buyers)
+81,**Medium partner program / writing**,Views + member reads,Stripe,Yes,`METHOD-ONLY`,`PARTIAL` (months)
+82,**YouTube / TikTok creator rewards**,100k+ views,AdSense,Yes,`METHOD-ONLY`,`NO` (needs video + audience)
+83,**Sponsored newsletter / blog post**,1 sponsor @ $100–$300,PayPal/crypto,Sometimes,`METHOD-ONLY`,`NO` (needs audience)
+84,**Affiliate marketing (crypto/tech)**,5–20 conversions × $10–$50,PayPal/USDT,Sometimes,`METHOD-ONLY`,`NO` (needs referrals)
+85,**Paid X/Twitter thread for a crypto project**,1 post $50–$200,USDC,No,`METHOD-ONLY`,`PARTIAL` (needs X account + selection)
+86,"**Dev.to / Hacker News ""Show HN"" → leads**",1 inbound client $100+,Crypto/PayPal,No,`METHOD-ONLY`,`PARTIAL`
+87,**Twitch / Kick streaming donations**,1–2 tips,PayPal/crypto,Sometimes,`METHOD-ONLY`,`NO` (needs audience)
+88,**Podcast / audiobook narration**,1 gig $100–$200,PayPal,Sometimes,`METHOD-ONLY`,`NO` (voice)
+89,"**Sell unused electronics / clothes** — eBay, Mercari, Vinted",2–5 items,PayPal/bank,Yes,`METHOD-ONLY`,`NO` (needs your items)
+90,**Flip thrift/clearance finds**,3–5 flips,PayPal,Yes,`METHOD-ONLY`,`NO` (capital + photos)
+91,"**Print-on-demand** — Printify, Redbubble",10–20 sales,PayPal/bank,Yes,`METHOD-ONLY`,"`PARTIAL` (design yes, sales slow)"
+92,**Drop-shipping**,3–5 sales margin $20+,Stripe/PayPal,Yes,`METHOD-ONLY`,`NO` (ads budget)
+93,"** Rent digital/physical asset** — Neighbor, Fat Llama",1–2 rentals,Bank/PayPal,Yes,`METHOD-ONLY`,`NO` (own asset)
+94,**Sell domain names / website flips**,1 flip $100+,Crypto/PayPal,No,`METHOD-ONLY`,`NO` (capital)
+95,"**Cashback / receipt apps** — Rakuten, Ibotta, Receipt Hog",$100 over months of shopping,PayPal/gift card,Sometimes,`METHOD-ONLY`,`NO` (needs real purchases)
+96,**Bank / card signup bonus**,1 bonus $100–$300,Bank deposit,**Yes (full KYC)**,`METHOD-ONLY`,`NO` (identity + credit)
+97,**Crypto exchange referral bonus**,5–10 active referees,USDT,Referee KYC,`METHOD-ONLY`,`NO` (needs real users)
+98,**Swag/loyalty points redemption**,Accumulate points → $100,Gift card/PayPal,No,`METHOD-ONLY`,`NO` (slow)
+99,**Paid beta / app-install testing on your phone**,10–20 test installs @ $2–$10,PayPal/gift card,No,`METHOD-ONLY`,`NO` (needs your phone)
+100,"**Sell harvested compute / bandwidth** — Grass, Render, Honeygain",$100 over weeks/months,Token/PayPal,No,`METHOD-ONLY`,`PARTIAL` (very low yield)
