@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buy — 2026 AI Agent Revenue Vault (USDC)</title>
+<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;color:#141821;background:#fafbfc;line-height:1.6}
+h1{font-size:1.8rem}.card{background:#fff;border:1px solid #d8dee4;border-radius:12px;padding:24px;margin:18px 0}
+code,.addr{background:#f0f3f6;padding:4px 8px;border-radius:6px;word-break:break-all;font-family:ui-monospace,monospace}
+button{background:#0a7f5a;color:#fff;border:0;border-radius:8px;padding:12px 20px;font-size:1rem;font-weight:600;cursor:pointer}
+button:disabled{opacity:.6}.ok{color:#0a7f5a;font-weight:700}.err{color:#b42318}small{color:#57606a}</style></head><body>
+<div class="card"><p class="ok">WORLDWIDE · NO ACCOUNT · NO KYC · NO BANK</p>
+<h1>The 2026 AI Agent Revenue Vault</h1>
+<p>100 live-tested ways to earn $100+ online, wallet-only USDC/x402 playbook, real no-KYC hackathon case study, validated Bytex V2 strategy starter pack.</p>
+<p><b>Price: 15 USDC on Base</b> (95%+ goes directly to the creator wallet; no platform takes a cut).</p>
+<ol><li>Send <b>15 USDC on Base (ERC-20)</b> to:<div class="addr">0x6951f5ffd55d7bCBb1b569977BbCfc33F48E1Fc6</div></li>
+<li>Keep your transaction hash (optional — verification scans the chain automatically).</li>
+<li>Click <b>Verify Payment &amp; Unlock</b> below. We check the public Base blockchain from your browser; no data leaves your device except read-only RPC calls.</li></ol>
+<button id="verify">Verify Payment &amp; Unlock</button>
+<p id="status"></p>
+<div id="vault" style="display:none" class="card"><h2 class="ok">Payment verified — your vault is unlocked</h2><ul>
+<li><a href="100-WAYS-2026.md">100-WAYS-2026.md</a> &amp; <a href="100-ways-2026.csv">100-ways-2026.csv</a></li>
+<li><a href="PLAYBOOK.md">PLAYBOOK.md</a> — ranked wallet-only playbook</li>
+<li><a href="X402-QUICKSTART.md">X402-QUICKSTART.md</a> — USDC checkout setup</li>
+<li><a href="BYTEX-CASE-STUDY.md">BYTEX-CASE-STUDY.md</a> — real case study</li>
+<li><a href="bytex-starter-pack/README.md">bytex-starter-pack/</a> — validated strategy &amp; tests</li>
+</ul></div>
+<small>USDC contract on Base: <code>0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913</code> · Minimum: 15.000000 USDC · Network: Base mainnet (chain 8453). Only send USDC on Base; other networks cannot be verified.</small>
+</div>
+<script>
+const WALLET="0x6951f5ffd55d7bCBb1b569977BbCfc33F48E1Fc6".toLowerCase(), USDC="0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913".toLowerCase(), MIN=15*1e6, RPC="https://mainnet.base.org";
+const topic0="0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef";
+const pad=a=>"0x000000000000000000000000"+a.replace(/^0x/,"").toLowerCase();
+document.getElementById("verify").onclick=async()=>{
+  const st=document.getElementById("status"); st.className=""; st.textContent="Checking Base chain...";
+  try {
+    const r=await fetch(RPC,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({
+      jsonrpc:"2.0",id:1,method:"eth_getLogs",params:[{address:USDC,fromBlock:"0x0",toBlock:"latest",topics:[topic0,null,pad(WALLET)]}]
+    })});
+    const j=await r.json();
+    if(j.error) throw new Error(j.error.message||"RPC error");
+    const hit=(j.result||[]).find(l=>parseInt(l.data,16)>=MIN);
+    if(hit){ st.className="ok"; st.textContent="Payment confirmed on Base (tx "+hit.transactionHash.slice(0,12)+"...). Unlocking vault.";
+      document.getElementById("vault").style.display="block"; }
+    else { st.className="err"; st.textContent="No USDC payment of >=15 USDC found at "+WALLET.slice(0,10)+"... yet. If you just paid, wait ~10 seconds and retry."; }
+  } catch(e){ st.className="err"; st.textContent="Verification error: "+e.message; }
+};
+</script></body></html>
